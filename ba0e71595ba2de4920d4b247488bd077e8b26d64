@@ -1,0 +1,18 @@
+src/ghclient.py
+  h_2b5e9c5d1581bf 39-52,141,204-206,309,339,355,371,429-430,433,474
+src/tick.py
+  h_2b5e9c5d1581bf 176-177
+tests/test_ghclient.py
+  h_2b5e9c5d1581bf 26-40
+---
+{
+  "schema_version": "zax-attestation/1.2.0",
+  "base_commit_sha": "ba0e71595ba2de4920d4b247488bd077e8b26d64",
+  "prompts": {},
+  "humans": {
+    "h_2b5e9c5d1581bf": {
+      "author": "jejette@zigbang.com"
+    }
+  },
+  "attribution_source": "human_fallback"
+}
