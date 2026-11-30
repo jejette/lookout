@@ -1,0 +1,39 @@
+src/monitor.py
+  965964ccaea87bce 7-29
+src/commenter.py
+  965964ccaea87bce 9,108-109,189-192,241-242
+tests/test_monitor_head_guard.py
+  965964ccaea87bce 1-56
+tests/test_commenter_reminder.py
+  965964ccaea87bce 14-30
+tests/test_reviewer.py
+  965964ccaea87bce 10-25
+---
+{
+  "schema_version": "zax-attestation/1.2.0",
+  "base_commit_sha": "fc1e9a698349d31ee61fb66423e94493e8835cac",
+  "prompts": {
+    "965964ccaea87bce": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c663c7ca-028e-4515-af4b-e5b3c3aa4ed8",
+        "model": "claude-opus-4-8"
+      },
+      "skills": [
+        {
+          "id": "clear",
+          "ts": "2026-11-30T02:55:38.560Z"
+        }
+      ],
+      "tool_counts": {
+        "Bash": 57,
+        "Read": 5,
+        "Edit": 10,
+        "Write": 1
+      },
+      "total_additions": 149,
+      "total_deletions": 0,
+      "overriden_lines": 0
+    }
+  }
+}
